@@ -14,7 +14,7 @@
 | Date du TD |15-12-26|
 | Dépôt Git (URL) | https://...https://github.com/Miangolaniainaramarison/examenWeb.git |
 | Branche rendue | `main` |
-| Dernier commit rendu (hash) | |
+| Dernier commit rendu (hash) | `e187a7ec3524156a4b100a57cceab3e8a7967cce` |
 | Lien vers le dépôt public ou accès donné à l'enseignant | |
 
 ### Membres du groupe
@@ -34,14 +34,14 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | RAMARISON Stephanie Miangolaniaina | RAKOTOARISOA Diarilaza Idealy Miora | terminé | à renseigner |
-| 1 | Table `categorie`, menu issu de la base | RAMARISON Stephanie Miangolaniaina | RAKOTOARISOA Diarilaza Idealy Miora | terminé | à renseigner |
-| 2 | Table `produit`, liste des produits d'une catégorie | RAKOTOARISOA Diarilaza Idealy Miora | RAMARISON Stephanie Miangolaniaina | terminé | à renseigner |
-| 3 | Fiche produit | RAKOTOARISOA Diarilaza Idealy Miora | RAMARISON Stephanie Miangolaniaina | terminé | à renseigner |
-| 4 | Backoffice : ajout et liste | RAMARISON Stephanie Miangolaniaina | RAKOTOARISOA Diarilaza Idealy Miora | terminé | à renseigner |
-| 5 | Backoffice : modification | RAMARISON Stephanie Miangolaniaina | RAKOTOARISOA Diarilaza Idealy Miora | terminé | à renseigner |
-| 6 | Backoffice : suppression, photos multiples | RAKOTOARISOA Diarilaza Idealy Miora | RAMARISON Stephanie Miangolaniaina | terminé | à renseigner |
-| 7 | CRUD catégorie, validations | RAKOTOARISOA Diarilaza Idealy Miora | RAMARISON Stephanie Miangolaniaina | terminé | à renseigner |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | RAMARISON Stephanie Miangolaniaina | RAKOTOARISOA Diarilaza Idealy Miora | terminé | `e187a7e` |
+| 1 | Table `categorie`, menu issu de la base | RAMARISON Stephanie Miangolaniaina | RAKOTOARISOA Diarilaza Idealy Miora | terminé | `e187a7e` |
+| 2 | Table `produit`, liste des produits d'une catégorie | RAKOTOARISOA Diarilaza Idealy Miora | RAMARISON Stephanie Miangolaniaina | terminé | `e187a7e` |
+| 3 | Fiche produit | RAKOTOARISOA Diarilaza Idealy Miora | RAMARISON Stephanie Miangolaniaina | terminé | `e187a7e` |
+| 4 | Backoffice : ajout et liste | RAMARISON Stephanie Miangolaniaina | RAKOTOARISOA Diarilaza Idealy Miora | terminé | `e187a7e` |
+| 5 | Backoffice : modification | RAMARISON Stephanie Miangolaniaina | RAKOTOARISOA Diarilaza Idealy Miora | terminé | `e187a7e` |
+| 6 | Backoffice : suppression, photos multiples | RAKOTOARISOA Diarilaza Idealy Miora | RAMARISON Stephanie Miangolaniaina | terminé | `e187a7e` |
+| 7 | CRUD catégorie, validations | RAKOTOARISOA Diarilaza Idealy Miora | RAMARISON Stephanie Miangolaniaina | terminé | `e187a7e` |
 
 ---
 
@@ -51,11 +51,11 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
-| 15/12/2026 | 14:30 | 15:30 | RAMARISON Stephanie Miangolaniaina | 0-1 | Mise en place du projet, copie des assets, layout, modèle des catégories et menu dynamique | `ecommerce/public/index.php`, `ecommerce/app/views/layout.php`, `ecommerce/app/views/partials/header.php`, `ecommerce/app/models/categorie.php` | à renseigner | OK |
-| 15/12/2026 | 15:30 | 16:30 | RAKOTOARISOA Diarilaza Idealy Miora | 2-3 | Création du catalogue SQLite, routes catégorie/produit et vues de liste et fiche | `ecommerce/sql/schema.sql`, `ecommerce/app/models/produit.php`, `ecommerce/app/views/produits.php`, `ecommerce/app/views/fiche.php` | à renseigner | OK |
-| 15/12/2026 | 16:30 | 17:30 | RAMARISON Stephanie Miangolaniaina | 4-5 | Création des vues du backoffice, ajout, liste et modification des produits | `ecommerce/app/views/admin/`, `ecommerce/public/index.php` | à renseigner | OK |
-| 15/12/2026 | 17:30 | 18:15 | RAKOTOARISOA Diarilaza Idealy Miora | 6-7 | Ajout des suppressions POST, photos multiples, CRUD catégorie, validations et SQL de photos | `ecommerce/public/index.php`, `ecommerce/app/models/produit.php`, `ecommerce/sql/schema.sql` | à renseigner | OK |
-| 15/12/2026 | 18:15 | 18:45 | RAMARISON Stephanie Miangolaniaina | 0-7 | Test HTTP des routes, correction du dossier public, validation SQLite et rédaction du journal | `JOURNAL-DE-TRAVAIL.md`, `ecommerce/todo.md`, `ecommerce/README.md` | à renseigner | OK |
+| 15/12/2026 | 14:30 | 15:30 | RAMARISON Stephanie Miangolaniaina | 0-1 | Mise en place du projet, copie des assets, layout, modèle des catégories et menu dynamique | `ecommerce/public/index.php`, `ecommerce/app/views/layout.php`, `ecommerce/app/views/partials/header.php`, `ecommerce/app/models/categorie.php` | `e187a7e` | OK |
+| 15/12/2026 | 15:30 | 16:30 | RAKOTOARISOA Diarilaza Idealy Miora | 2-3 | Création du catalogue SQLite, routes catégorie/produit et vues de liste et fiche | `ecommerce/sql/schema.sql`, `ecommerce/app/models/produit.php`, `ecommerce/app/views/produits.php`, `ecommerce/app/views/fiche.php` | `e187a7e` | OK |
+| 15/12/2026 | 16:30 | 17:30 | RAMARISON Stephanie Miangolaniaina | 4-5 | Création des vues du backoffice, ajout, liste et modification des produits | `ecommerce/app/views/admin/`, `ecommerce/public/index.php` | `e187a7e` | OK |
+| 15/12/2026 | 17:30 | 18:15 | RAKOTOARISOA Diarilaza Idealy Miora | 6-7 | Ajout des suppressions POST, photos multiples, CRUD catégorie, validations et SQL de photos | `ecommerce/public/index.php`, `ecommerce/app/models/produit.php`, `ecommerce/sql/schema.sql` | `e187a7e` | OK |
+| 15/12/2026 | 18:15 | 18:45 | RAMARISON Stephanie Miangolaniaina | 0-7 | Test HTTP des routes, correction du dossier public, validation SQLite et rédaction du journal | `JOURNAL-DE-TRAVAIL.md`, `ecommerce/todo.md`, `ecommerce/README.md` | `e187a7e` | OK |
 
 ---
 
@@ -121,8 +121,8 @@ faits les modifications necessaires aux code pour bqu ils adpte aux fichcier jou
 
 | N° | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
 |---|---|---|---|---|
-| 1 | RAMARISON Stephanie Miangolaniaina | 0-7 | modifiée | à renseigner après les commits |
-| 2 | RAMARISON Stephanie Miangolaniaina | 0-7 | modifiée | à renseigner après les commits |
+| 1 | RAMARISON Stephanie Miangolaniaina | 0-7 | modifiée | `e187a7e` |
+| 2 | RAMARISON Stephanie Miangolaniaina | 0-7 | modifiée | `e187a7e` |
 
 ---
 

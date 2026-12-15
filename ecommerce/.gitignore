@@ -1,0 +1,6 @@
+vendor/
+composer.phar
+*.log
+.DS_Store
+public/uploads/*
+!public/uploads/.gitkeep

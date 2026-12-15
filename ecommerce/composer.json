@@ -1,0 +1,10 @@
+{
+    "require": {
+        "flightphp/core": "^1.3"
+    },
+    "config": {
+        "audit": {
+            "block-insecure": false
+        }
+    }
+}

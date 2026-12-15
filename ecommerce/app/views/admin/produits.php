@@ -1,0 +1,5 @@
+<h1>Produits</h1><a class="btn btn-success mb-3" href="/admin/produits/ajout">Ajouter un produit</a>
+<?php if (!empty($message)): ?><div class="alert alert-<?= htmlspecialchars($messageType ?? 'info') ?>"><?= htmlspecialchars($message) ?></div><?php endif; ?>
+<table class="table table-striped table-bordered bg-white"><thead><tr><th>ID</th><th>Nom</th><th>Prix</th><th>Catégorie</th><th>Actions</th></tr></thead><tbody>
+<?php foreach ($produits as $produit): ?><tr><td><?= (int)$produit['id'] ?></td><td><?= htmlspecialchars($produit['nom']) ?></td><td>$<?= number_format($produit['prix'],2) ?></td><td><?= htmlspecialchars($produit['categorie_nom']) ?></td><td><a class="btn btn-sm btn-primary" href="/admin/produits/<?= (int)$produit['id'] ?>/modifier">Modifier</a> <form method="post" action="/admin/produits/<?= (int)$produit['id'] ?>/supprimer" style="display:inline" onsubmit="return confirm('Supprimer ce produit ?')"><button class="btn btn-sm btn-danger">Supprimer</button></form></td></tr><?php endforeach; ?>
+</tbody></table>

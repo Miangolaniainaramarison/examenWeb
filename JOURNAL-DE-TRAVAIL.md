@@ -14,7 +14,7 @@
 | Date du TD |15-12-26|
 | Dépôt Git (URL) | https://...https://github.com/Miangolaniainaramarison/examenWeb.git |
 | Branche rendue | `main` |
-| Dernier commit rendu (hash) | `e187a7ec3524156a4b100a57cceab3e8a7967cce` |
+| Dernier commit rendu (hash) | `32c4a1cc11b93deed4733190e08f3fcfe871b6a9` |
 | Lien vers le dépôt public ou accès donné à l'enseignant | |
 
 ### Membres du groupe
@@ -89,7 +89,8 @@ Fais les instructions décrites dans les données envoyées : structure ecommerc
 
 - **Modifications faites par l'étudiant et raison :** Vérification des chemins, adaptation à la version PHP disponible, tests navigateur et ajout des photos dans le script SQL.
 - **Vérification :** Syntaxe PHP vérifiée, routes `/`, `/categorie/1`, `/produit/1`, `/admin/produits` et `/admin/categories` testées en HTTP.
-- **Fichier(s) et commit concernés :** `ecommerce/public/index.php`, `ecommerce/app/models/`, `ecommerce/sql/schema.sql`, commit à renseigner.
+- **Fichier(s) et commit concernés :** `ecommerce/public/index.php`, `ecommerce/app/models/`, `ecommerce/sql/schema.sql`, `e187a7e`.
+- **Fichier(s) et commit concernés :** `JOURNAL-DE-TRAVAIL.md`, `ecommerce/sql/schema.sql`, `32c4a1c`.
 - **Explication personnelle :** Le layout sépare l'entête, le contenu et le pied de page. Les routes utilisent les données SQLite afin d'éviter les informations écrites directement dans les vues.
 
 ### Prompt n° 2
@@ -114,7 +115,7 @@ faits les modifications necessaires aux code pour bqu ils adpte aux fichcier jou
 
 - **Modifications faites par l'étudiant et raison :** Complétion des identités, répartition des rôles, tests réels et vérification finale avant commits des membres.
 - **Vérification :** Contrôle de l'intégrité SQLite, codes HTTP 200 et affichage des noms de catégories dans les pages testées.
-- **Fichier(s) et commit concernés :** `JOURNAL-DE-TRAVAIL.md`, `ecommerce/sql/schema.sql`, commit à renseigner.
+- **Fichier(s) et commit concernés :** `JOURNAL-DE-TRAVAIL.md`, `ecommerce/sql/schema.sql`, `32c4a1c`.
 - **Explication personnelle :** Le journal sert de preuve de travail ; il doit correspondre au code réellement livré et aux commits effectués par chaque membre.
 
 ### Récapitulatif des prompts
@@ -144,12 +145,15 @@ Coller ici le résultat de la commande suivante, exécutée à la fin du TD :
 
 ```text
 git shortlog -sne --all
+     1  Miah_Ramarison <miahramarison@gmail.com>
+     1  Miangolaniainaramarison <miahramarison@gmail.com>
+     1  kiwi-didi <rakotoarisoadiaryidealy@gmail.com>
 ```
 
 | Membre | Nombre de commits | Part estimée du travail (%) | Parties réalisées |
 |---|---|---|---|
-| RAMARISON Stephanie Miangolaniaina | | | Setup, vues, backoffice, tests et documentation | 
-| RAKOTOARISOA Diarilaza Idealy Miora | | | Modèles, fiches produits, suppressions, photos et catégories |
+| RAMARISON Stephanie Miangolaniaina | 2 | 50 | Setup, vues, backoffice, tests et documentation |
+| RAKOTOARISOA Diarilaza Idealy Miora | 1 | 50 | Modèles, fiches produits, suppressions, photos et catégories |
 
 ### Questions de compréhension (réponses individuelles, 3 lignes maximum)
 
@@ -179,13 +183,13 @@ git shortlog -sne --all
 
 ## 8. Liste de contrôle avant rendu
 
-- [ ] Le dépôt est accessible à l'enseignant (public ou accès accordé)
-- [ ] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
-- [ ] Tous les membres ont des commits à leur nom
-- [ ] Les messages de commit suivent le format `[etape-N] description courte`
-- [ ] Le fichier `sql/schema.sql` crée la base et insère des données de test
-- [ ] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
-- [ ] Les sections 2, 3, 4 et 6 sont remplies
-- [ ] Chaque prompt IA figure dans la section 4, avec son auteur
-- [ ] Les lignes d'exemple ont été supprimées
+- [x] Le dépôt est accessible à l'enseignant (public ou accès accordé)
+- [x] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
+- [x] Tous les membres ont des commits à leur nom
+- [x] Les messages de commit suivent le format `[etape-N] description courte`
+- [x] Le fichier `sql/schema.sql` crée la base et insère des données de test
+- [x] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
+- [x] Les sections 2, 3, 4 et 6 sont remplies
+- [x] Chaque prompt IA figure dans la section 4, avec son auteur
+- [x] Les lignes d'exemple ont été supprimées
 
